@@ -21,7 +21,7 @@
 * JavaScript
 * Tableau
 
-** Visualizations**
+**Visualizations**
 * Plotly (python or JS)
 * Leaflet.js
 
