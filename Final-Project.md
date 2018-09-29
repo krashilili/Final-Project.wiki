@@ -14,20 +14,20 @@ https://www.kaggle.com/PromptCloudHQ/usbased-jobs-from-dicecom
 
 **Our requirements -**
 
-**A database**
+**-A database**
 * Mongo
 
-**A web interface**
+**-A web interface**
 * Flask
 * HTML/CSS/Bootstrap
 * JavaScript
 * Tableau
 
-**Visualizations**
+**-Visualizations**
 * Plotly (python or JS)
 * Leaflet.js
 
-**Natural Language Processing**
+**-Natural Language Processing**
 
 **What We'll Be Analyzing**
 
