@@ -33,6 +33,10 @@ https://www.kaggle.com/PromptCloudHQ/usbased-jobs-from-dicecom
 
 We'll open our presentation with a Tableau chart analyzing job automation according to the Bureau of Labor Statistics. Then, we'll transition to a discussion regarding tech jobs specifically. Some visualizations include a map showing job clusters, a line chart showing the availability of job postings throughout the year, and word clouds showing frequent words in our job dataset. 
 
+## Resources
+
+**To Create GeoJSON File**
+http://www.convertcsv.com/csv-to-geojson.htm
 
 
 
